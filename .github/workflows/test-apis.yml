@@ -10,7 +10,6 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,4 +24,3 @@ jobs:
           STREAMING_API_KEY: ${{ secrets.STREAMING_API_KEY }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: node scripts/test-apis.js
-        
