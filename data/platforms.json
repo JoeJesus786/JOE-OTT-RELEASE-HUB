@@ -1,0 +1,65 @@
+{
+  "lastUpdated": null,
+  "platforms": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "countries": ["IN", "US", "GB", "CA", "AU"]
+    },
+    {
+      "id": "prime-video",
+      "name": "Amazon Prime Video",
+      "countries": ["IN", "US", "GB", "CA", "AU"]
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "countries": ["US", "GB", "CA", "AU"]
+    },
+    {
+      "id": "jiohotstar",
+      "name": "JioHotstar",
+      "countries": ["IN"]
+    },
+    {
+      "id": "sonyliv",
+      "name": "SonyLIV",
+      "countries": ["IN"]
+    },
+    {
+      "id": "zee5",
+      "name": "ZEE5",
+      "countries": ["IN"]
+    },
+    {
+      "id": "sun-nxt",
+      "name": "Sun NXT",
+      "countries": ["IN"]
+    },
+    {
+      "id": "aha",
+      "name": "Aha",
+      "countries": ["IN"]
+    },
+    {
+      "id": "apple-tv-plus",
+      "name": "Apple TV+",
+      "countries": ["IN", "US", "GB", "CA", "AU"]
+    },
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "countries": ["US"]
+    },
+    {
+      "id": "max",
+      "name": "Max",
+      "countries": ["US"]
+    },
+    {
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "countries": ["IN", "US", "GB", "CA", "AU", "JP"]
+    }
+  ]
+}
